@@ -7,6 +7,7 @@ namespace oop_session01
 {
  public  struct shipmet
     {
+<<<<<<< HEAD
         private string Description;
        private double weight;
        
@@ -38,12 +39,18 @@ namespace oop_session01
         }
 
 
+=======
+        public string Description;
+        public double weight;
+        public decimal DeliveryFree;
+>>>>>>> 8d487c4878de1e8e3385267fe92ba953871d013a
         // a) a) Identify at least three problems with this design from an encapsulation perspective.
         //1- all field is public so any one can change it
         //2- the struct is public so any one can create it and change it
         //3- the struct is mutable so any one can change it
         //b) b) How can private fields and public properties improve this design
         //we can access the field but we can't change it from outside the struct
+<<<<<<< HEAD
         public string GetTrackingCode()
         {
             return TrackingCode;
@@ -100,6 +107,8 @@ namespace oop_session01
         {
             Console.WriteLine($"Description: {Description}, Weight: {weight}, Delivery Fee: {DeliveryFree}, Tracking Code: {TrackingCode}, Estimated Cost: {EstimatedCost}");
         }
+=======
+>>>>>>> 8d487c4878de1e8e3385267fe92ba953871d013a
 
 
     }
