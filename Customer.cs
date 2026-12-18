@@ -6,6 +6,7 @@ namespace oop_session01
 {
  public class Customer
     {
-        public string Name;
+        public string? Name;
+
     }
 }
